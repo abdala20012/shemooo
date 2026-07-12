@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>شيمو 🧶 — كل حاجة هاند ميد بحب</title>
+<meta name="description" content="شيمو — كل حاجة هاند ميد: كوش وصواني خطوبة وورد أفراح وشنط وجرابات وهدايا مصنوعة بإيد وحب." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Baloo+Bhaijaan+2:wght@400;500;700;800&family=Marhey:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --milk:#FFF6F0;--blush:#FFE0EB;--blush-2:#FFEFF4;--rose:#F25C8A;--rose-deep:#E0437A;
+    --berry:#5E2A47;--berry-soft:#8A5A72;--lavender:#C9B6E4;--gold:#F2B441;--mint:#A8D8C4;
+    --card:#FFFFFF;--line:#F3DCE4;
+    --shadow:0 14px 34px -18px rgba(94,42,71,.35);--shadow-sm:0 8px 18px -12px rgba(94,42,71,.3);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Baloo Bhaijaan 2',sans-serif;background:var(--milk);color:var(--berry);line-height:1.7;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  button{font-family:inherit;cursor:pointer;border:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+
+  /* NAV */
+  .nav{position:sticky;top:0;z-index:40;background:rgba(255,246,240,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .nav-logo{font-family:'Marhey',cursive;font-weight:700;font-size:22px;color:var(--rose);display:flex;align-items:center;gap:6px;direction:ltr}
+  .nav-logo span{font-size:18px}
+  .nav-links{display:flex;gap:22px;align-items:center;font-weight:500;font-size:15px}
+  .nav-links a{color:var(--berry-soft);transition:color .2s}
+  .nav-links a:hover{color:var(--rose)}
+  @media(max-width:640px){.nav-links{display:none}}
+
+  /* HERO */
+  .hero{position:relative;text-align:center;padding:54px 18px 78px;background:radial-gradient(120% 90% at 50% -10%, var(--blush) 0%, var(--blush-2) 42%, var(--milk) 80%);overflow:hidden}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:22px;background:radial-gradient(circle at 11px -1px, transparent 11px, var(--milk) 12px) repeat-x;background-size:22px 22px}
+  .logo-wrap{position:relative;display:flex;flex-direction:column;align-items:center;margin-bottom:14px}
+  .logo{font-family:'Marhey',cursive;font-weight:800;font-size:clamp(58px,15vw,120px);line-height:1.05;background:linear-gradient(120deg,var(--rose) 0%,var(--rose-deep) 32%,var(--lavender) 66%,var(--gold) 100%);background-size:240% 240%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s ease-in-out infinite, floaty 4.2s ease-in-out infinite, pop .8s cubic-bezier(.2,1.4,.5,1) backwards;text-shadow:0 6px 0 rgba(255,255,255,.4);filter:drop-shadow(0 12px 18px rgba(226,67,122,.24))}
+  .stitch{width:132px;max-width:46%;margin-top:2px}
+  .stitch path{fill:none;stroke:var(--rose);stroke-width:3;stroke-linecap:round;stroke-dasharray:1 11}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(-1deg)}}
+  @keyframes shimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+  @keyframes pop{from{transform:translateY(40px) scale(.4);opacity:0}}
+  .arts{margin-top:12px;transform:rotate(-6deg);background:#fff;border:1.5px dashed var(--rose);color:var(--berry);font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:700;font-size:15px;padding:6px 16px 7px;border-radius:11px;box-shadow:var(--shadow-sm);display:inline-flex;align-items:center;gap:6px;direction:ltr}
+  .arts .yarn{display:inline-block;animation:bob 3.2s ease-in-out infinite;font-size:1em}
+  .tagline{margin:16px auto 0;max-width:540px;font-size:clamp(15px,4vw,18px);color:var(--berry-soft);font-weight:500}
+  .hero-cta{margin-top:26px;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;font-weight:700;font-size:17px;padding:14px 30px;border-radius:50px;box-shadow:0 14px 28px -10px rgba(226,67,122,.6);transition:transform .2s, box-shadow .2s}
+  .hero-cta:hover{transform:translateY(-3px);box-shadow:0 18px 34px -10px rgba(226,67,122,.7)}
+  .spark{position:absolute;pointer-events:none;font-size:24px;opacity:.85;animation:twinkle 3.5s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{transform:scale(.7) rotate(0);opacity:.3}50%{transform:scale(1.1) rotate(15deg);opacity:.95}}
+
+  /* SECTIONS */
+  .sec{padding:40px 0}
+  .sec-title{font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;font-size:26px;text-align:center;color:var(--berry);margin-bottom:6px;display:flex;align-items:center;justify-content:center;gap:8px}
+  .sec-sub{text-align:center;color:var(--berry-soft);margin-bottom:26px;font-size:15px}
+  .toolbar{display:flex;flex-direction:column;gap:14px;align-items:center;margin-bottom:26px}
+  .search{width:100%;max-width:420px;display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:50px;padding:11px 18px;box-shadow:var(--shadow-sm)}
+  .search input{border:none;outline:none;flex:1;font-family:inherit;font-size:15px;color:var(--berry);background:transparent}
+  .search input::placeholder{color:#c9a9b6}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .chip{background:#fff;border:1.5px solid var(--line);color:var(--berry-soft);padding:8px 18px;border-radius:50px;font-weight:600;font-size:14px;transition:.2s}
+  .chip:hover{border-color:var(--rose);color:var(--rose)}
+  .chip.active{background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;border-color:transparent;box-shadow:0 8px 16px -8px rgba(226,67,122,.55)}
+
+  /* GRID + CARDS */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
+  @media(max-width:520px){.grid{grid-template-columns:repeat(2,1fr);gap:14px}}
+  .card{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s, box-shadow .25s}
+  .card:hover{transform:translateY(-6px);box-shadow:0 22px 40px -18px rgba(94,42,71,.45)}
+  .card-img{aspect-ratio:1/1;position:relative;background:linear-gradient(135deg,var(--blush),var(--lavender));overflow:hidden;cursor:pointer}
+  .card-img img{width:100%;height:100%;object-fit:cover}
+  .card-img .ph{position:absolute;inset:0;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:rgba(94,42,71,.45)}
+  .card-img .ph b{font-size:26px;opacity:.5}
+  .badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(94,42,71,.82);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:50px}
+  .badge.new{background:var(--mint);color:#1c5c45}
+  .card-body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card-name{font-weight:700;font-size:16px;color:var(--berry);line-height:1.4;cursor:pointer}
+  .card-name:hover{color:var(--rose)}
+  .card-desc{font-size:13px;color:var(--berry-soft);flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .swatch-mini{display:flex;gap:5px;align-items:center}
+  .swatch-mini i{width:13px;height:13px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--line)}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:2px}
+  .price{font-family:'Baloo 2',cursive;font-weight:700;font-size:19px;color:var(--rose-deep)}
+  .price small{font-size:13px;font-weight:500;color:var(--berry-soft)}
+  .add-btn{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;font-weight:700;font-size:13px;padding:9px 13px;border-radius:50px;transition:transform .15s;white-space:nowrap}
+  .add-btn:hover{transform:scale(1.05)}
+  .add-btn:disabled{background:#d9c4cd;cursor:not-allowed;transform:none}
+  .empty{text-align:center;padding:50px 20px;color:var(--berry-soft)}
+  .empty .em{font-size:54px;display:block;margin-bottom:10px}
+
+  /* FOOTER */
+  .foot{margin-top:40px;background:linear-gradient(180deg,var(--blush-2),var(--blush));padding:44px 18px 30px;text-align:center;position:relative}
+  .foot::before{content:"";position:absolute;left:0;right:0;top:-2px;height:20px;background:radial-gradient(circle at 10px 21px, transparent 11px, var(--blush-2) 12px) repeat-x;background-size:22px 22px}
+  .foot-logo{font-family:'Marhey',cursive;font-weight:700;font-size:34px;color:var(--rose);direction:ltr}
+  .socials{display:flex;gap:14px;justify-content:center;margin:18px 0 14px;flex-wrap:wrap}
+  .soc{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;box-shadow:var(--shadow-sm);transition:transform .2s;color:var(--berry)}
+  .soc:hover{transform:translateY(-4px) scale(1.05)}
+  .soc svg{width:24px;height:24px}
+  .foot-num{font-weight:700;color:var(--berry);font-size:16px;direction:ltr;display:inline-block}
+  .foot-made{margin-top:14px;font-size:13px;color:var(--berry-soft)}
+
+  /* FABs */
+  .fab{position:fixed;bottom:20px;inset-inline-start:20px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px -6px rgba(37,211,102,.6);animation:bob 2.8s ease-in-out infinite}
+  .fab svg{width:30px;height:30px;fill:#fff}
+  .cart-fab{position:fixed;bottom:20px;inset-inline-end:20px;z-index:50;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--rose-deep));display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 10px 26px -6px rgba(226,67,122,.6)}
+  .cart-count{position:absolute;top:-4px;inset-inline-end:-4px;min-width:24px;height:24px;border-radius:50%;background:var(--berry);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid var(--milk)}
+  .cart-count.zero{display:none}
+
+  /* OVERLAY */
+  .overlay{position:fixed;inset:0;background:rgba(94,42,71,.45);backdrop-filter:blur(2px);z-index:60;opacity:0;visibility:hidden;transition:.25s}
+  .overlay.show{opacity:1;visibility:visible}
+
+  /* CART DRAWER */
+  .drawer{position:fixed;top:0;inset-inline-end:0;height:100%;width:min(380px,90vw);background:var(--milk);z-index:70;display:flex;flex-direction:column;box-shadow:-12px 0 40px -10px rgba(94,42,71,.4);transform:translateX(110%);transition:transform .3s ease}
+  [dir=rtl] .drawer{transform:translateX(-110%)}
+  .drawer.show{transform:translateX(0)!important}
+  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px;border-bottom:1px solid var(--line)}
+  .drawer-head h3{font-size:20px;color:var(--rose)}
+  .x-btn{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);font-size:18px;color:var(--berry);display:flex;align-items:center;justify-content:center}
+  .drawer-body{flex:1;overflow-y:auto;padding:14px 18px}
+  .cart-row{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;margin-bottom:10px}
+  .cart-row img{width:64px;height:64px;border-radius:12px;object-fit:cover;background:var(--blush);flex-shrink:0}
+  .cart-row .ci-info{flex:1;min-width:0}
+  .cart-row .ci-info b{font-size:14px;display:block;color:var(--berry)}
+  .cart-row .ci-var{font-size:12px;color:var(--berry-soft)}
+  .cart-row .ci-price{color:var(--rose-deep);font-weight:700;font-family:'Baloo 2',cursive;font-size:15px;margin-top:2px}
+  .stepper{display:inline-flex;align-items:center;gap:0;background:var(--blush-2);border-radius:50px;overflow:hidden}
+  .stepper button{width:30px;height:30px;background:transparent;color:var(--rose-deep);font-size:18px;font-weight:700}
+  .stepper span{min-width:26px;text-align:center;font-weight:700;font-size:14px}
+  .ci-remove{background:transparent;color:#c98ba2;font-size:13px;margin-top:6px}
+  .drawer-foot{padding:16px 18px;border-top:1px solid var(--line);background:#fff}
+  .cart-total{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin-bottom:12px;color:var(--berry)}
+  .cart-total span{color:var(--rose-deep);font-family:'Baloo 2',cursive}
+  .btn-checkout{display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;font-weight:800;font-size:16px;padding:14px;border-radius:16px;width:100%}
+  .btn-checkout.dim{background:#d9c4cd;pointer-events:none}
+  .cart-empty{text-align:center;color:var(--berry-soft);padding:40px 10px}
+  .cart-empty span{font-size:46px;display:block;margin-bottom:8px}
+
+  /* PRODUCT MODAL */
+  .modal{position:fixed;z-index:70;top:50%;left:50%;transform:translate(-50%,-46%) scale(.96);width:min(860px,94vw);max-height:90vh;overflow-y:auto;background:#fff;border-radius:26px;box-shadow:0 30px 70px -20px rgba(94,42,71,.5);opacity:0;visibility:hidden;transition:.25s}
+  .modal.show{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}
+  .modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  @media(max-width:640px){.modal-grid{grid-template-columns:1fr}}
+  .modal-close{position:absolute;top:12px;inset-inline-end:12px;z-index:5;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.9);font-size:18px;color:var(--berry);box-shadow:var(--shadow-sm)}
+  .m-gallery{background:linear-gradient(135deg,var(--blush),var(--lavender))}
+  .m-main{aspect-ratio:1/1;overflow:hidden}
+  .m-main img{width:100%;height:100%;object-fit:cover}
+  .m-main .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:46px;color:rgba(94,42,71,.4)}
+  .m-thumbs{display:flex;gap:8px;padding:10px;flex-wrap:wrap;background:#fff}
+  .m-thumbs img{width:56px;height:56px;border-radius:10px;object-fit:cover;cursor:pointer;border:2px solid transparent}
+  .m-thumbs img.active{border-color:var(--rose)}
+  .modal-info{padding:24px}
+  .modal-info h3{font-size:24px;color:var(--berry);margin-bottom:4px}
+  .m-price{font-family:'Baloo 2',cursive;font-weight:700;font-size:26px;color:var(--rose-deep);margin-bottom:12px}
+  .m-price small{font-size:15px;color:var(--berry-soft);font-weight:500}
+  .m-desc{color:var(--berry-soft);font-size:15px;margin-bottom:18px}
+  .m-opt{margin-bottom:16px}
+  .m-opt>label{display:block;font-weight:700;font-size:14px;margin-bottom:8px;color:var(--berry)}
+  .swatches{display:flex;gap:8px;flex-wrap:wrap}
+  .swatch{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1.5px solid var(--line);border-radius:50px;padding:6px 13px 6px 9px;font-weight:600;font-size:14px;color:var(--berry);transition:.15s}
+  .swatch i{width:18px;height:18px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
+  .swatch.active{border-color:var(--rose);background:var(--blush-2);box-shadow:0 4px 10px -5px rgba(226,67,122,.5)}
+  .sizes{display:flex;gap:8px;flex-wrap:wrap}
+  .size-pill{min-width:46px;padding:9px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:14px;color:var(--berry);transition:.15s}
+  .size-pill.active{border-color:var(--rose);background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff}
+  .m-qty{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+  .m-qty label{font-weight:700;font-size:14px;color:var(--berry)}
+  .modal-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .btn-cart{flex:1;min-width:150px;background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;font-weight:800;font-size:15px;padding:14px;border-radius:16px}
+  .btn-wa{flex:1;min-width:150px;display:flex;align-items:center;justify-content:center;gap:7px;background:#25D366;color:#fff;font-weight:800;font-size:15px;padding:14px;border-radius:16px}
+
+  /* ADMIN */
+  .admin{display:none;min-height:100vh;background:var(--milk);padding:24px 0 60px}
+  .admin.show{display:block}
+  .site.hide{display:none}
+  .admin-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+  .admin-head h2{font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;color:var(--rose);font-size:24px;display:flex;gap:8px;align-items:center}
+  .btn{background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;font-weight:700;padding:11px 20px;border-radius:14px;font-size:15px;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.ghost{background:#fff;color:var(--berry);border:1.5px solid var(--line)}
+  .btn.sm{padding:7px 14px;font-size:13px;border-radius:10px}
+  .btn.danger{background:#fff;color:#d6336c;border:1.5px solid #f5c2d3}
+  .login-box{max-width:380px;margin:60px auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow);text-align:center}
+  .login-box h3{font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;color:var(--rose);margin-bottom:6px;font-size:22px}
+  .login-box p{color:var(--berry-soft);font-size:14px;margin-bottom:18px}
+  .tabs{display:flex;gap:10px;margin-bottom:22px}
+  .tab{flex:1;padding:12px;border-radius:14px;background:#fff;border:1.5px solid var(--line);font-weight:700;color:var(--berry-soft);transition:.2s}
+  .tab.active{background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;border-color:transparent}
+  .panel{display:none}.panel.show{display:block}
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow-sm);margin-bottom:24px}
+  .form-card h3{font-size:18px;margin-bottom:16px;color:var(--berry);display:flex;gap:8px;align-items:center}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-weight:600;font-size:14px;margin-bottom:6px;color:var(--berry)}
+  .field .hint{font-weight:400;font-size:12px;color:var(--berry-soft)}
+  .field input,.field textarea,.field select{width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:15px;color:var(--berry);outline:none;background:#fff;transition:border .2s}
+  .field input:focus,.field textarea:focus,.field select:focus{border-color:var(--rose)}
+  .field textarea{resize:vertical;min-height:70px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:520px){.row2{grid-template-columns:1fr}}
+  .switch{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+  .switch input{width:auto}
+  .form-actions{display:flex;gap:10px;margin-top:6px}
+  .img-previews{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .img-prev{position:relative;width:74px;height:74px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .img-prev img{width:100%;height:100%;object-fit:cover}
+  .img-prev button{position:absolute;top:2px;inset-inline-end:2px;width:20px;height:20px;border-radius:50%;background:rgba(94,42,71,.8);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;line-height:1}
+  .item-row{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px;box-shadow:var(--shadow-sm)}
+  .item-row img{width:56px;height:56px;border-radius:12px;object-fit:cover;flex-shrink:0;background:var(--blush)}
+  .item-meta{flex:1;min-width:0}
+  .item-meta b{display:block;font-size:15px;color:var(--berry)}
+  .item-meta span{font-size:13px;color:var(--berry-soft)}
+  .item-actions{display:flex;gap:8px;flex-shrink:0}
+  .note{background:#FFF3F7;border:1px solid #f5c8da;border-radius:14px;padding:14px 16px;color:#a23b62;font-size:14px;margin-bottom:18px;line-height:1.7}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--berry);color:#fff;padding:13px 22px;border-radius:14px;font-weight:700;z-index:99;opacity:0;transition:.3s}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  @media(prefers-reduced-motion:reduce){.logo span,.arts .yarn,.fab,.spark{animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="site" id="site">
+  <nav class="nav"><div class="wrap nav-in">
+    <a href="#" class="nav-logo">شيمو <span>🧶 Art's</span></a>
+    <div class="nav-links"><a href="#shop">المنتجات</a><a href="#about">عننا</a><a href="#contact">تواصلي معانا</a></div>
+  </div></nav>
+
+  <header class="hero">
+    <span class="spark" style="top:18%;left:12%">✨</span>
+    <span class="spark" style="top:30%;right:14%;animation-delay:1s">💖</span>
+    <span class="spark" style="top:60%;left:8%;animation-delay:.6s">🌸</span>
+    <span class="spark" style="top:14%;right:30%;animation-delay:1.4s">✨</span>
+    <span class="spark" style="bottom:24%;right:10%;animation-delay:.3s">🧶</span>
+    <div class="logo-wrap">
+      <div class="logo">شيمو</div>
+      <svg class="stitch" viewBox="0 0 132 10" aria-hidden="true"><path d="M2,5 H130"/></svg>
+      <div class="arts">Art's <span class="yarn">🧶</span></div>
+    </div>
+    <p class="tagline">كل حاجة هنا معموله بإيد وحب 💕 .</p>
+    <a href="#shop" class="hero-cta">تسوّقي دلوقتي 🛍️</a>
+  </header>
+
+  <main class="sec" id="shop"><div class="wrap">
+    <h2 class="sec-title">منتجاتنا 💗</h2>
+    <p class="sec-sub">اختاري اللي يعجبك، ضيفيه للسلة واطلبي الكل مرة واحدة</p>
+    <div class="toolbar">
+      <div class="search">🔍 <input id="search" type="text" placeholder="دوّري على منتج..." /></div>
+      <div class="chips" id="chips"><button class="chip active" data-cat="all">الكل 🌸</button></div>
+    </div>
+    <div id="products" class="grid"></div>
+  </div></main>
+
+  <section class="sec" id="about"><div class="wrap">
+    <h2 class="sec-title">عن شيمو 🌷</h2>
+    <p class="sec-sub" style="max-width:600px;margin-inline:auto">كل قطعة بنعملها بإيدينا بحب — من كوش وصواني الخطوبة وبوكيهات الأفراح، للشنط والجرابات وكل حاجة هاند ميد. بنحوّل التفاصيل الصغيرة لحاجة فيها روح تفضل ذكرى حلوة 💕</p>
+  </div></section>
+
+  <footer class="foot" id="contact">
+    <div class="foot-logo">شيمو 🧶</div>
+    <p style="color:var(--berry-soft);margin-top:4px">تواصلي معانا في أي وقت 💌</p>
+    <div class="socials">
+      <a class="soc" id="wa-link" target="_blank" rel="noopener" title="واتساب"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.034zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+      <a class="soc" id="tt-link" href="https://www.tiktok.com/@dodo.arts0" target="_blank" rel="noopener" title="تيك توك"><svg viewBox="0 0 24 24" fill="#000"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64c.28 0 .56.04.82.12V9.4a6.33 6.33 0 00-1.04-.08A6.34 6.34 0 005 20.1a6.34 6.34 0 0010.86-4.43V8.31a8.16 8.16 0 004.77 1.52V6.69h-1.04z"/></svg></a>
+    </div>
+    <a class="foot-num" id="num-link">+20 151 535 1143</a>
+    <p class="foot-made">صُنع بحب 💕 — شيمو</p>
+  </footer>
+
+  <a class="fab" id="fab" target="_blank" rel="noopener" title="استفسار واتساب"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.034zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+  <button class="cart-fab" id="cart-fab" title="السلة">🛒<span class="cart-count zero" id="cart-count">0</span></button>
+</div>
+
+<!-- OVERLAY + DRAWER + MODAL -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="cart-drawer">
+  <div class="drawer-head"><h3>🛒 سلة الطلبات</h3><button class="x-btn" id="cart-close">✕</button></div>
+  <div class="drawer-body" id="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="cart-total">الإجمالي <span id="cart-total">0 ج</span></div>
+    <a class="btn-checkout dim" id="cart-checkout" target="_blank" rel="noopener">اطلبي عبر واتساب 🛍️</a>
+  </div>
+</aside>
+
+<div class="modal" id="prod-modal">
+  <button class="modal-close" id="modal-close">✕</button>
+  <div class="modal-grid">
+    <div class="m-gallery">
+      <div class="m-main" id="m-main"></div>
+      <div class="m-thumbs" id="m-thumbs"></div>
+    </div>
+    <div class="modal-info">
+      <h3 id="m-name"></h3>
+      <div class="m-price"><span id="m-price">0</span> <small>ج</small></div>
+      <p class="m-desc" id="m-desc"></p>
+      <div class="m-opt" id="m-colors-wrap" style="display:none"><label>اللون</label><div class="swatches" id="m-colors"></div></div>
+      <div class="m-opt" id="m-sizes-wrap" style="display:none"><label>المقاس</label><div class="sizes" id="m-sizes"></div></div>
+      <div class="m-qty"><label>الكمية</label><div class="stepper"><button id="m-minus">−</button><span id="m-qty">1</span><button id="m-plus">+</button></div></div>
+      <div class="modal-actions">
+        <button class="btn-cart" id="m-add">🛒 أضيفي للسلة</button>
+        <a class="btn-wa" id="m-order" target="_blank" rel="noopener">اطلبي دلوقتي</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN -->
+<div class="admin" id="admin"><div class="wrap">
+  <div class="admin-head">
+    <h2>🧁 لوحة تحكم شيمو</h2>
+    <div style="display:flex;gap:10px"><a class="btn ghost sm" href="#">⬅ المتجر</a><button class="btn ghost sm" id="cfg-open" style="display:none">⚙️ الربط</button><button class="btn ghost sm" id="logout" style="display:none">خروج</button></div>
+  </div>
+  <div id="config-view" style="display:none"><div class="login-box">
+    <h3>ربط Supabase ⚙️</h3><p>الصقي بيانات مشروعك مرة واحدة بس، وهتتحفظ على الجهاز ده.</p>
+    <div class="field"><input id="cfg-url" type="text" placeholder="Project URL — https://xxxx.supabase.co" dir="ltr" style="text-align:left" /></div>
+    <div class="field"><input id="cfg-key" type="text" placeholder="anon public key" dir="ltr" style="text-align:left" /></div>
+    <button class="btn" id="cfg-save" style="width:100%">💾 حفظ وربط</button>
+    <p id="cfg-err" style="color:#d6336c;margin-top:12px;display:none"></p>
+    <p style="font-size:13px;color:#a98;margin-top:14px;line-height:1.9">
+      بتلاقي الاتنين دول في Supabase →<br><b>Project Settings → API</b><br>
+      <b>Project URL</b> = الرابط · <b>anon public</b> = المفتاح
+    </p>
+  </div></div>
+  <div id="login-view"><div class="login-box">
+    <h3>تسجيل الدخول 🔐</h3><p>دخول لوحة التحكم بتاعتك يا دودو</p>
+    <div class="field"><input id="adm-email" type="email" placeholder="الإيميل" /></div>
+    <div class="field"><input id="adm-pass" type="password" placeholder="كلمة السر" /></div>
+    <button class="btn" id="login-btn" style="width:100%">دخول</button>
+    <p id="login-err" style="color:#d6336c;margin-top:12px;display:none"></p>
+  </div></div>
+  <div id="dash-view" style="display:none">
+    <div id="config-note" class="note" style="display:none">⚙️ لسه مظبطتش بيانات Supabase في أول الكود. ظبطي <b>SUPABASE_URL</b> و<b>SUPABASE_ANON_KEY</b> عشان الحفظ يشتغل.</div>
+    <div class="tabs"><button class="tab active" data-panel="prod">🛍️ المنتجات</button><button class="tab" data-panel="cat">🏷️ الأقسام</button></div>
+
+    <div class="panel show" id="panel-prod">
+      <div class="form-card">
+        <h3 id="prod-form-title">➕ إضافة منتج جديد</h3>
+        <input type="hidden" id="p-id" />
+        <div class="field"><label>اسم المنتج</label><input id="p-name" placeholder="مثلاً: دبدوب كروشيه" /></div>
+        <div class="field"><label>الوصف</label><textarea id="p-desc" placeholder="تفاصيل صغيرة عن المنتج..."></textarea></div>
+        <div class="row2">
+          <div class="field"><label>السعر (جنيه)</label><input id="p-price" type="number" placeholder="0" /></div>
+          <div class="field"><label>القسم</label><select id="p-cat"></select></div>
+        </div>
+        <div class="field"><label>الألوان <span class="hint">(افصلي بفاصلة، وممكن لون|كود مثلاً: وردي|#F25C8A)</span></label><input id="p-colors" placeholder="وردي|#F25C8A, لبني|#C9B6E4, موف" /></div>
+        <div class="field"><label>المقاسات <span class="hint">(افصلي بفاصلة، سيبيها فاضية لو مفيش)</span></label><input id="p-sizes" placeholder="صغير, وسط, كبير" /></div>
+        <div class="field">
+          <label>صور المنتج <span class="hint">(تقدري تختاري أكتر من صورة)</span></label>
+          <input id="p-img" type="file" accept="image/*" multiple />
+          <div class="img-previews" id="p-img-list"></div>
+        </div>
+        <div class="field switch"><input id="p-stock" type="checkbox" checked /> <label style="margin:0">متوفر للطلب</label></div>
+        <div class="form-actions"><button class="btn" id="p-save">💾 حفظ المنتج</button><button class="btn ghost" id="p-reset" style="display:none">إلغاء</button></div>
+      </div>
+      <div id="prod-list"></div>
+    </div>
+
+    <div class="panel" id="panel-cat">
+      <div class="form-card">
+        <h3>➕ إضافة قسم</h3>
+        <div class="row2"><div class="field"><label>اسم القسم</label><input id="c-name" placeholder="مثلاً: أميجورومي" /></div><div class="field"><label>إيموجي</label><input id="c-emoji" placeholder="🧸" value="🧶" /></div></div>
+        <button class="btn" id="c-save">💾 حفظ القسم</button>
+      </div>
+      <div id="cat-list"></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+/* =========================================================
+   ⚙️  إعدادات — غيّري دول ببيانات مشروعك من Supabase
+   ========================================================= */
+/* تقدري تسيبي القيمتين دول زي ماهما وتظبطي الربط من شاشة الإعدادات
+   جوه لوحة التحكم (#admin) — أسهل وأأمن. */
+const DEFAULT_SUPABASE_URL  = "https://hqfsrvlavrzjkabpirqq.supabase.co";
+const DEFAULT_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhxZnNydmxhdnJ6amthYnBpcnFxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM4ODIxNjMsImV4cCI6MjA5OTQ1ODE2M30.9o6ZAZPiZy_robFJJmaNZE4gPTY9lOOd5OFtymrjwkQ";
+const WHATSAPP_NUMBER = "201515351143";
+const TIKTOK_URL = "https://www.tiktok.com/@dodo.arts0";
+const STORAGE_BUCKET = "product-images";
+/* ========================================================= */
+
+/* بنقرأ بيانات الربط من المتصفح الأول (لو ظبطتيها من لوحة التحكم)،
+   ولو مش موجودة بنرجع للقيم اللي فوق. */
+const SAVED_URL = (localStorage.getItem('dodo_supabase_url') || '').trim();
+const SAVED_KEY = (localStorage.getItem('dodo_supabase_key') || '').trim();
+const SUPABASE_URL      = SAVED_URL || DEFAULT_SUPABASE_URL;
+const SUPABASE_ANON_KEY = SAVED_KEY || DEFAULT_SUPABASE_ANON_KEY;
+
+const isConfigured =
+  SUPABASE_URL.startsWith("https://") &&
+  !SUPABASE_URL.includes("YOUR-PROJECT") &&
+  SUPABASE_ANON_KEY.length > 20;
+let sb = null;
+if (isConfigured && window.supabase) sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+/* بيانات تجريبية تظهر لحد ما تربطي Supabase */
+const DEMO_CATS = [{id:'d1',name:'كوش',emoji:'💒'},{id:'d2',name:'صواني خطوبة',emoji:'💍'},{id:'d3',name:'ورد أفراح',emoji:'💐'},{id:'d4',name:'شنط هاند ميد',emoji:'👜'},{id:'d5',name:'جرابات هاند ميد',emoji:'🧦'},{id:'d6',name:'هاند ميد',emoji:'🤍'}];
+const U = {
+  bouq:'https://images.unsplash.com/photo-1521520368710-3ab197656d60?w=700&h=700&fit=crop&q=70&auto=format',
+  bride:'https://images.unsplash.com/photo-1521543832500-49e69fb2bea2?w=700&h=700&fit=crop&q=70&auto=format',
+  pink:'https://images.unsplash.com/photo-1495610015663-83e7e5246070?w=700&h=700&fit=crop&q=70&auto=format',
+  knit:'https://images.unsplash.com/photo-1627667539472-75fbc7f4654d?w=700&h=700&fit=crop&q=70&auto=format',
+  yarn:'https://images.unsplash.com/photo-1668072587859-f0f30c8fa938?w=700&h=700&fit=crop&q=70&auto=format'
+};
+const DEMO_PRODUCTS = [
+  {id:'p1',name:'كوشة خطوبة مزيّنة',description:'كوشة خطوبة مزيّنة بالورد والقماش، بتتفصّل حسب الثيم واللون اللي تحبيه.',price:2500,category_id:'d1',images:[U.bride,U.bouq],colors:[{name:'وردي',hex:'#F25C8A'},{name:'ذهبي',hex:'#E8B84B'},{name:'أبيض',hex:'#F7F2EC'}],sizes:[],in_stock:true},
+  {id:'p2',name:'صينية خطوبة مزيّنة',description:'صينية خطوبة متزيّنة بالورد والشيفون والإكسسوار، شكلها فخم.',price:450,category_id:'d2',images:[U.pink],colors:[{name:'وردي',hex:'#F2A6C0'},{name:'ذهبي',hex:'#E8B84B'}],sizes:[],in_stock:true},
+  {id:'p3',name:'بوكيه ورد أفراح',description:'بوكيه عروسة بالورد الطبيعي شكله الصناعي الفخم، يفضل ذكرى.',price:350,category_id:'d3',images:[U.bouq],colors:[{name:'وردي',hex:'#F2A6C0'},{name:'أحمر',hex:'#D6455B'},{name:'أبيض',hex:'#F7F2EC'}],sizes:[],in_stock:true},
+  {id:'p4',name:'شنطة كروشيه هاند ميد',description:'شنطة يد صيفي مصنوعة بإيد بخيط قطني.',price:320,category_id:'d4',images:[U.knit],colors:[{name:'بيج',hex:'#E8D2B5'},{name:'وردي',hex:'#F2A6C0'}],sizes:[],in_stock:true},
+  {id:'p5',name:'جوارب بيبي هاند ميد',description:'جوارب بيبي كروشيه قطنية ناعمة، هدية لطيفة للمواليد.',price:90,category_id:'d5',images:[U.yarn],colors:[{name:'لبني',hex:'#C9B6E4'},{name:'وردي',hex:'#F25C8A'}],sizes:['0-6 شهور','6-12 شهر'],in_stock:true},
+  {id:'p6',name:'سكرنشي كروشيه',description:'ربطة شعر كروشيه على شكل وردة، بألوان بناتي.',price:55,category_id:'d6',images:[U.yarn],colors:[{name:'وردي',hex:'#F25C8A'},{name:'موف',hex:'#C9B6E4'}],sizes:[],in_stock:true},
+];
+
+let CATS=[], PRODUCTS=[], activeCat='all', searchTerm='', CART=[];
+
+const $=(s,el=document)=>el.querySelector(s);
+const $$=(s,el=document)=>[...el.querySelectorAll(s)];
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2400);}
+function esc(s){return (s==null?'':String(s)).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function waLink(t){return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;}
+function imgsOf(p){return (p.images&&p.images.length)?p.images:(p.image_url?[p.image_url]:[]);}
+function find(id){return PRODUCTS.find(x=>x.id===id);}
+
+/* social */
+$('#wa-link').href=waLink("مرحبا شيمو 💕 حابة أستفسر عن منتجاتكم");
+$('#fab').href=waLink("مرحبا شيمو 💕 حابة أستفسر عن منتجاتكم");
+$('#num-link').href=waLink("مرحبا شيمو 💕");
+$('#tt-link').href=TIKTOK_URL;
+
+/* ---------- data ---------- */
+async function loadData(){
+  if(sb){
+    try{
+      const [{data:c},{data:p}]=await Promise.all([
+        sb.from('categories').select('*').order('sort_order',{ascending:true}),
+        sb.from('products').select('*').order('created_at',{ascending:false}),
+      ]);
+      CATS=c||[]; PRODUCTS=p||[];
+    }catch(e){console.error(e);CATS=DEMO_CATS;PRODUCTS=DEMO_PRODUCTS;}
+  } else {CATS=DEMO_CATS;PRODUCTS=DEMO_PRODUCTS;}
+  renderChips();renderProducts();
+}
+function renderChips(){
+  const box=$('#chips');
+  box.innerHTML=`<button class="chip ${activeCat==='all'?'active':''}" data-cat="all">الكل 🌸</button>`+
+    CATS.map(c=>`<button class="chip ${activeCat===c.id?'active':''}" data-cat="${c.id}">${esc(c.name)} ${c.emoji||''}</button>`).join('');
+  $$('.chip',box).forEach(ch=>ch.onclick=()=>{activeCat=ch.dataset.cat;renderChips();renderProducts();});
+}
+function catName(id){const c=CATS.find(x=>x.id===id);return c?`${c.name} ${c.emoji||''}`:'';}
+
+function renderProducts(){
+  const box=$('#products');
+  let list=PRODUCTS.filter(p=>activeCat==='all'||p.category_id===activeCat);
+  if(searchTerm) list=list.filter(p=>(p.name||'').toLowerCase().includes(searchTerm));
+  if(!list.length){box.innerHTML=`<div class="empty" style="grid-column:1/-1"><span class="em">🧺</span>مفيش منتجات هنا دلوقتي... تابعينا قريب 💕</div>`;return;}
+  box.innerHTML=list.map(p=>{
+    const imgs=imgsOf(p);
+    const img=imgs.length?`<img src="${esc(imgs[0])}" alt="${esc(p.name)}" loading="lazy"/>`:`<div class="ph"><b>📷</b>صورة قريبًا</div>`;
+    const dots=(p.colors&&p.colors.length)?`<div class="swatch-mini">${p.colors.slice(0,4).map(c=>`<i style="background:${esc(c.hex||'#eecbd8')}"></i>`).join('')}</div>`:'';
+    return `<article class="card">
+      <div class="card-img" onclick="openProduct('${p.id}')">${img}${p.in_stock?'':'<span class="badge">نفد 😢</span>'}</div>
+      <div class="card-body">
+        <div class="card-name" onclick="openProduct('${p.id}')">${esc(p.name)}</div>
+        <div class="card-desc">${esc(p.description)}</div>
+        ${dots}
+        <div class="card-foot">
+          <span class="price">${p.price}<small> ج</small></span>
+          ${p.in_stock?`<button class="add-btn" onclick="quickAdd('${p.id}')">🛒 للسلة</button>`:`<button class="add-btn" disabled>نفد</button>`}
+        </div>
+      </div></article>`;
+  }).join('');
+}
+$('#search').oninput=e=>{searchTerm=e.target.value.trim().toLowerCase();renderProducts();};
+
+/* ---------- product modal ---------- */
+let M={p:null,color:null,size:null,qty:1,img:0};
+window.openProduct=(id)=>{
+  const p=find(id);if(!p)return;
+  M={p,color:null,size:null,qty:1,img:0};
+  $('#m-name').textContent=p.name;
+  $('#m-price').textContent=p.price;
+  $('#m-desc').textContent=p.description||'';
+  $('#m-qty').textContent='1';
+  renderGallery();renderOptions();updateModalOrderLink();
+  openOverlay();$('#prod-modal').classList.add('show');
+};
+function renderGallery(){
+  const imgs=imgsOf(M.p);
+  const main=$('#m-main');
+  main.innerHTML=imgs.length?`<img src="${esc(imgs[M.img])}" alt="${esc(M.p.name)}"/>`:`<div class="ph">🧶</div>`;
+  $('#m-thumbs').innerHTML=imgs.length>1?imgs.map((u,i)=>`<img src="${esc(u)}" class="${i===M.img?'active':''}" onclick="setMainImg(${i})"/>`).join(''):'';
+}
+window.setMainImg=(i)=>{M.img=i;renderGallery();};
+function renderOptions(){
+  const p=M.p;
+  const cw=$('#m-colors-wrap'),sw=$('#m-sizes-wrap');
+  if(p.colors&&p.colors.length){
+    cw.style.display='';
+    $('#m-colors').innerHTML=p.colors.map(c=>`<button class="swatch ${M.color===c.name?'active':''}" onclick="selColor('${esc(c.name)}')">${c.hex?`<i style="background:${esc(c.hex)}"></i>`:''}${esc(c.name)}</button>`).join('');
+  } else cw.style.display='none';
+  if(p.sizes&&p.sizes.length){
+    sw.style.display='';
+    $('#m-sizes').innerHTML=p.sizes.map(s=>`<button class="size-pill ${M.size===s?'active':''}" onclick="selSize('${esc(s)}')">${esc(s)}</button>`).join('');
+  } else sw.style.display='none';
+}
+window.selColor=(c)=>{M.color=c;renderOptions();};
+window.selSize=(s)=>{M.size=s;renderOptions();};
+$('#m-plus').onclick=()=>{M.qty++;$('#m-qty').textContent=M.qty;};
+$('#m-minus').onclick=()=>{if(M.qty>1){M.qty--;$('#m-qty').textContent=M.qty;}};
+function modalValid(){
+  if(M.p.colors&&M.p.colors.length&&!M.color){toast('اختاري اللون 🌸');return false;}
+  if(M.p.sizes&&M.p.sizes.length&&!M.size){toast('اختاري المقاس 📏');return false;}
+  return true;
+}
+function updateModalOrderLink(){
+  // single-item direct order respects current selection at click time via onclick handler
+}
+$('#m-add').onclick=()=>{
+  if(!modalValid())return;
+  addToCart(M.p,M.color,M.size,M.qty);
+  closeModal();openCart();
+};
+$('#m-order').onclick=(e)=>{
+  if(!modalValid()){e.preventDefault();return;}
+  const p=M.p;const v=[M.color,M.size].filter(Boolean).join('، ');
+  const line=`${p.name}${v?` (${v})`:''} ×${M.qty} = ${p.price*M.qty} ج`;
+  e.currentTarget.href=waLink(`مرحبا شيمو 💕\nحابة أطلب:\n${line}\nالإجمالي: ${p.price*M.qty} ج 🛍️`);
+};
+
+/* ---------- cart ---------- */
+window.quickAdd=(id)=>{
+  const p=find(id);if(!p||!p.in_stock)return;
+  if((p.colors&&p.colors.length)||(p.sizes&&p.sizes.length)){openProduct(id);return;}
+  addToCart(p,null,null,1);bumpCart();toast('اتضاف للسلة 🛒');
+};
+function addToCart(p,color,size,qty){
+  const key=`${p.id}|${color||''}|${size||''}`;
+  const ex=CART.find(i=>i.key===key);
+  if(ex) ex.qty+=qty; else CART.push({key,id:p.id,name:p.name,price:p.price,image:imgsOf(p)[0]||'',color,size,qty});
+  renderCart();bumpCart();
+}
+window.cartQty=(key,d)=>{const i=CART.find(x=>x.key===key);if(!i)return;i.qty+=d;if(i.qty<=0)CART=CART.filter(x=>x.key!==key);renderCart();};
+window.cartRemove=(key)=>{CART=CART.filter(x=>x.key!==key);renderCart();};
+function cartTotal(){return CART.reduce((s,i)=>s+i.price*i.qty,0);}
+function cartCount(){return CART.reduce((s,i)=>s+i.qty,0);}
+function bumpCart(){const n=cartCount();const b=$('#cart-count');b.textContent=n;b.classList.toggle('zero',n===0);}
+function renderCart(){
+  bumpCart();
+  const body=$('#cart-items'),co=$('#cart-checkout');
+  $('#cart-total').textContent=cartTotal()+' ج';
+  if(!CART.length){body.innerHTML=`<div class="cart-empty"><span>🧺</span>السلة فاضية... اختاري حاجة حلوة 💕</div>`;co.classList.add('dim');co.removeAttribute('href');return;}
+  body.innerHTML=CART.map(i=>{
+    const v=[i.color,i.size].filter(Boolean).join('، ');
+    const im=i.image?`<img src="${esc(i.image)}"/>`:`<div style="width:64px;height:64px;border-radius:12px;background:var(--blush);display:flex;align-items:center;justify-content:center;font-size:24px">🧶</div>`;
+    return `<div class="cart-row">${im}<div class="ci-info"><b>${esc(i.name)}</b>${v?`<div class="ci-var">${esc(v)}</div>`:''}<div class="ci-price">${i.price*i.qty} ج</div><button class="ci-remove" onclick="cartRemove('${i.key}')">🗑️ شيلي</button></div><div class="stepper" style="align-self:center"><button onclick="cartQty('${i.key}',1)">+</button><span>${i.qty}</span><button onclick="cartQty('${i.key}',-1)">−</button></div></div>`;
+  }).join('');
+  co.classList.remove('dim');
+  let msg=`مرحبا شيمو 💕\nحابة أطلب:\n`;
+  CART.forEach((i,n)=>{const v=[i.color,i.size].filter(Boolean).join('، ');msg+=`${n+1}) ${i.name}${v?` (${v})`:''} ×${i.qty} = ${i.price*i.qty} ج\n`;});
+  msg+=`الإجمالي: ${cartTotal()} ج 🛍️`;
+  co.href=waLink(msg);
+}
+
+/* ---------- overlay/drawer/modal control ---------- */
+function openOverlay(){$('#overlay').classList.add('show');}
+function maybeCloseOverlay(){if(!$('#prod-modal').classList.contains('show')&&!$('#cart-drawer').classList.contains('show'))$('#overlay').classList.remove('show');}
+function closeModal(){$('#prod-modal').classList.remove('show');maybeCloseOverlay();}
+function openCart(){renderCart();openOverlay();$('#cart-drawer').classList.add('show');}
+function closeCart(){$('#cart-drawer').classList.remove('show');maybeCloseOverlay();}
+$('#cart-fab').onclick=openCart;
+$('#cart-close').onclick=closeCart;
+$('#modal-close').onclick=closeModal;
+$('#overlay').onclick=()=>{closeModal();closeCart();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCart();}});
+
+/* =========================================================
+   ADMIN
+   ========================================================= */
+const site=$('#site'),admin=$('#admin');
+function route(){
+  if(location.hash==='#admin'){site.classList.add('hide');admin.classList.add('show');initAdmin();}
+  else{site.classList.remove('hide');admin.classList.remove('show');}
+}
+window.addEventListener('hashchange',route);
+let adminReady=false;
+async function initAdmin(){
+  if(!isConfigured){showConfig();return;}
+  if(adminReady)return;adminReady=true;
+  const {data}=await sb.auth.getSession();
+  if(data.session)showDash();else showLogin();
+}
+function showConfig(){$('#config-view').style.display='block';$('#login-view').style.display='none';$('#dash-view').style.display='none';$('#logout').style.display='none';$('#cfg-open').style.display='none';$('#cfg-url').value=SAVED_URL;$('#cfg-key').value=SAVED_KEY;}
+function showLogin(){$('#config-view').style.display='none';$('#login-view').style.display='block';$('#dash-view').style.display='none';$('#logout').style.display='none';$('#cfg-open').style.display='inline-block';}
+function showDash(){$('#config-view').style.display='none';$('#login-view').style.display='none';$('#dash-view').style.display='block';$('#logout').style.display='inline-block';$('#cfg-open').style.display='inline-block';loadCatsAdmin();loadProdsAdmin();}
+$('#cfg-open').onclick=showConfig;
+$('#cfg-save').onclick=()=>{
+  const url=$('#cfg-url').value.trim(),key=$('#cfg-key').value.trim(),err=$('#cfg-err');
+  if(!url.startsWith('https://')||url.includes('YOUR-PROJECT')){err.textContent='رابط المشروع لازم يبدأ بـ https:// ويكون رابط Supabase بتاعك 😕';err.style.display='block';return;}
+  if(key.length<20){err.textContent='المفتاح (anon key) ناقص أو غلط 😕';err.style.display='block';return;}
+  localStorage.setItem('dodo_supabase_url',url);localStorage.setItem('dodo_supabase_key',key);
+  err.style.display='none';toast('اتحفظ ✅ بنعيد التحميل...');setTimeout(()=>location.reload(),700);
+};
+$('#login-btn').onclick=async()=>{
+  if(!sb)return;
+  const email=$('#adm-email').value.trim(),pass=$('#adm-pass').value,el=$('#login-err');
+  const {error}=await sb.auth.signInWithPassword({email,password:pass});
+  if(error){
+    const m=(error.message||'').toLowerCase();let msg='حصل خطأ في الدخول 😕';
+    if(m.includes('invalid'))      msg='الإيميل أو كلمة السر غلط — أو المستخدم لسه مش متعمل في Supabase 😕';
+    else if(m.includes('confirm')) msg='الإيميل لسه محتاج تأكيد. روحي Supabase → Authentication وأكّدي المستخدم (أو اقفلي التأكيد من الإعدادات) 📧';
+    else if(m.includes('rate'))    msg='محاولات كتير ورا بعض — استني شوية وجرّبي تاني ⏳';
+    else msg='حصل خطأ: '+error.message;
+    el.textContent=msg;el.style.display='block';
+  } else showDash();
+};
+$('#logout').onclick=async()=>{if(sb)await sb.auth.signOut();showLogin();};
+$$('.tab').forEach(t=>t.onclick=()=>{$$('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');$$('.panel').forEach(p=>p.classList.remove('show'));$(`#panel-${t.dataset.panel}`).classList.add('show');});
+
+/* categories */
+async function loadCatsAdmin(){
+  if(sb){const {data}=await sb.from('categories').select('*').order('sort_order');CATS=data||[];}
+  $('#p-cat').innerHTML=CATS.length?CATS.map(c=>`<option value="${c.id}">${esc(c.name)} ${c.emoji||''}</option>`).join(''):'<option value="">— ضيفي قسم الأول —</option>';
+  $('#cat-list').innerHTML=CATS.length?CATS.map(c=>`<div class="item-row"><div style="width:56px;height:56px;border-radius:12px;background:var(--blush-2);display:flex;align-items:center;justify-content:center;font-size:26px">${c.emoji||'🧶'}</div><div class="item-meta"><b>${esc(c.name)}</b><span>قسم</span></div><div class="item-actions"><button class="btn danger sm" onclick="delCat('${c.id}')">🗑️ مسح</button></div></div>`).join(''):`<div class="empty">لسه مفيش أقسام</div>`;
+}
+$('#c-save').onclick=async()=>{
+  const name=$('#c-name').value.trim(),emoji=$('#c-emoji').value.trim()||'🧶';
+  if(!name)return toast('اكتبي اسم القسم 🌸');
+  if(!sb)return toast('ظبطي Supabase الأول ⚙️');
+  const {error}=await sb.from('categories').insert({name,emoji,sort_order:CATS.length});
+  if(error)return toast('حصل خطأ 😕');
+  $('#c-name').value='';$('#c-emoji').value='🧶';toast('اتضاف القسم 🎉');loadCatsAdmin();
+};
+window.delCat=async(id)=>{if(!confirm('متأكدة عايزة تمسحي القسم ده؟'))return;const {error}=await sb.from('categories').delete().eq('id',id);if(error)return toast('حصل خطأ 😕');toast('اتمسح ✅');loadCatsAdmin();loadProdsAdmin();};
+
+/* products */
+async function loadProdsAdmin(){
+  if(sb){const {data}=await sb.from('products').select('*').order('created_at',{ascending:false});PRODUCTS=data||[];}
+  $('#prod-list').innerHTML=PRODUCTS.length?PRODUCTS.map(p=>{
+    const im=imgsOf(p)[0];
+    return `<div class="item-row">${im?`<img src="${esc(im)}"/>`:`<div style="width:56px;height:56px;border-radius:12px;background:var(--blush);display:flex;align-items:center;justify-content:center;font-size:24px">🧶</div>`}<div class="item-meta"><b>${esc(p.name)}</b><span>${p.price} ج • ${catName(p.category_id)||'بدون قسم'} ${p.in_stock?'':'• نفد'}</span></div><div class="item-actions"><button class="btn ghost sm" onclick='editProd("${p.id}")'>✏️</button><button class="btn danger sm" onclick="delProd('${p.id}')">🗑️</button></div></div>`;
+  }).join(''):`<div class="empty">لسه مفيش منتجات — ضيفي أول واحد ⬆️</div>`;
+}
+let editImages=[],newFiles=[];
+$('#p-img').onchange=e=>{newFiles=[...newFiles,...e.target.files];e.target.value='';renderImgPreviews();};
+function renderImgPreviews(){
+  const box=$('#p-img-list');
+  const ex=editImages.map((u,i)=>`<div class="img-prev"><img src="${esc(u)}"/><button onclick="rmImg('ex',${i})">✕</button></div>`).join('');
+  const nw=newFiles.map((f,i)=>`<div class="img-prev"><img src="${URL.createObjectURL(f)}"/><button onclick="rmImg('new',${i})">✕</button></div>`).join('');
+  box.innerHTML=ex+nw;
+}
+window.rmImg=(type,i)=>{if(type==='ex')editImages.splice(i,1);else newFiles.splice(i,1);renderImgPreviews();};
+function parseColors(v){return v.split(',').map(s=>s.trim()).filter(Boolean).map(s=>{const [name,hex]=s.split('|').map(x=>x&&x.trim());return hex?{name,hex}:{name};});}
+function parseSizes(v){return v.split(',').map(s=>s.trim()).filter(Boolean);}
+async function uploadOne(file){
+  const ext=file.name.split('.').pop();
+  const path=`${Date.now()}-${Math.random().toString(36).slice(2,8)}.${ext}`;
+  const {error}=await sb.storage.from(STORAGE_BUCKET).upload(path,file);
+  if(error){console.error(error);return null;}
+  return sb.storage.from(STORAGE_BUCKET).getPublicUrl(path).data.publicUrl;
+}
+$('#p-save').onclick=async()=>{
+  if(!sb)return toast('ظبطي Supabase الأول ⚙️');
+  const name=$('#p-name').value.trim();if(!name)return toast('اكتبي اسم المنتج 🌸');
+  const id=$('#p-id').value;
+  $('#p-save').textContent='⏳ بيحفظ...';$('#p-save').disabled=true;
+  try{
+    const uploaded=[];
+    for(const f of newFiles){const u=await uploadOne(f);if(u)uploaded.push(u);}
+    const images=[...editImages,...uploaded];
+    const payload={
+      name,price:parseFloat($('#p-price').value)||0,description:$('#p-desc').value.trim(),
+      category_id:$('#p-cat').value||null,in_stock:$('#p-stock').checked,
+      colors:parseColors($('#p-colors').value),sizes:parseSizes($('#p-sizes').value),
+      images,image_url:images[0]||null
+    };
+    let res=id?await sb.from('products').update(payload).eq('id',id):await sb.from('products').insert(payload);
+    if(res.error)throw res.error;
+    toast(id?'اتعدّل المنتج ✅':'اتضاف المنتج 🎉');resetProdForm();loadProdsAdmin();
+  }catch(e){console.error(e);toast('حصل خطأ — اتأكدي إنك ضفتي أعمدة images/colors/sizes 😕');}
+  $('#p-save').textContent='💾 حفظ المنتج';$('#p-save').disabled=false;
+};
+window.editProd=(id)=>{
+  const p=find(id);if(!p)return;
+  $('#p-id').value=p.id;$('#p-name').value=p.name;$('#p-desc').value=p.description||'';
+  $('#p-price').value=p.price;$('#p-cat').value=p.category_id||'';$('#p-stock').checked=p.in_stock;
+  $('#p-colors').value=(p.colors||[]).map(c=>c.hex?`${c.name}|${c.hex}`:c.name).join(', ');
+  $('#p-sizes').value=(p.sizes||[]).join(', ');
+  editImages=imgsOf(p).slice();newFiles=[];renderImgPreviews();
+  $('#prod-form-title').textContent='✏️ تعديل المنتج';$('#p-reset').style.display='inline-block';
+  window.scrollTo({top:0,behavior:'smooth'});
+};
+function resetProdForm(){
+  $('#p-id').value='';$('#p-name').value='';$('#p-desc').value='';$('#p-price').value='';
+  $('#p-colors').value='';$('#p-sizes').value='';$('#p-stock').checked=true;$('#p-img').value='';
+  editImages=[];newFiles=[];renderImgPreviews();
+  $('#prod-form-title').textContent='➕ إضافة منتج جديد';$('#p-reset').style.display='none';
+}
+$('#p-reset').onclick=resetProdForm;
+window.delProd=async(id)=>{if(!confirm('متأكدة عايزة تمسحي المنتج ده؟'))return;const {error}=await sb.from('products').delete().eq('id',id);if(error)return toast('حصل خطأ 😕');toast('اتمسح ✅');loadProdsAdmin();};
+
+/* init */
+loadData();renderCart();route();
+</script>
+</body>
+</html>
